@@ -15,4 +15,8 @@ Welcome to the study wiki!
 * 용어2
   * 용어2-1
 # 문서링크
-[Test] (https://github.com/pey9797/study)
+[Test](https://github.com/pey9797/study)
+
+[미생성 문서1](https://github.com/pey9797/study/wiki/미생성)
+
+[[미생성 문서2]]
